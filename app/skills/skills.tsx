@@ -50,7 +50,7 @@ export default function Skills() {
     },
     {
       name: "Figma",
-      icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/Figma/Figma-original.svg",
+      icon: "/images/Figma.png",
     },
   ];
 

@@ -113,7 +113,7 @@ export default function Hero() {
             I’m sharpening my skills in modern design tools and user research 
             methodologies, driven by the goal of crafting digital products that people love to use.
             <br />
-            <br />I am currently improving my skills in UI/UX desing, 
+            <br />I am currently improving my skills in UI/UX design, 
             with the goal of becoming a competent in the future.
           </p>
 
